@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="Efeito sonoro de sirene com luzes vermelha e azul.">
+  <title>Sirene de Polícia</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <div class="topline"><span class="dot"></span> EFEITO SONORO • DEMONSTRAÇÃO</div>
+    <h1>SIRENE DE POLÍCIA</h1>
+    <p class="subtitle">SOM DE EMERGÊNCIA</p>
+
+    <div class="lightbar" aria-hidden="true">
+      <div class="light red" id="redLight"></div>
+      <div class="light blue" id="blueLight"></div>
+    </div>
+
+    <div class="status" id="status" aria-live="polite">PRONTO PARA INICIAR</div>
+    <p class="hint" id="hint">Toque em INICIAR para liberar o áudio no navegador.</p>
+
+    <button class="start" id="startBtn" type="button">▶ INICIAR SIRENE</button>
+    <button class="stop" id="stopBtn" type="button" disabled>✕ DESLIGAR</button>
+
+    <p class="footnote">Use apenas como efeito sonoro/brincadeira. Não utilize para se passar por autoridade ou causar alarme público.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

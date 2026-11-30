@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; }
+html, body { margin: 0; min-height: 100%; background: #080b12; }
+body {
+  min-height: 100vh; min-height: 100svh; display: grid; place-items: center;
+  padding: 22px; font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #fff;
+}
+.app {
+  width: min(100%, 440px); text-align: center; padding: 34px 22px 26px;
+  border: 1px solid #263248; border-radius: 28px;
+  background: linear-gradient(160deg, #151d2d 0%, #0b101b 62%);
+  box-shadow: 0 22px 70px #0009;
+}
+.topline { color: #aab6ca; font-size: 11px; letter-spacing: 1.5px; font-weight: 700; }
+.dot { display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 50%; background: #ef4444; }
+h1 { margin: 22px 0 5px; font-size: clamp(25px, 7vw, 34px); line-height: 1.1; letter-spacing: .5px; }
+.subtitle { margin: 0; color: #91a0b8; font-size: 12px; letter-spacing: 3px; }
+.lightbar { display: flex; justify-content: center; gap: 22px; margin: 36px 0 26px; }
+.light { width: 112px; height: 90px; border-radius: 22px; opacity: .28; box-shadow: inset 0 0 16px #fff3, 0 0 22px currentColor; }
+.red { background: #ef233c; color: #ef233c; }
+.blue { background: #1769ff; color: #1769ff; }
+.lightbar.active .red { animation: redflash .7s infinite alternate; }
+.lightbar.active .blue { animation: blueflash .7s infinite alternate; }
+@keyframes redflash { from { opacity: 1; } to { opacity: .22; } }
+@keyframes blueflash { from { opacity: .22; } to { opacity: 1; } }
+.status { font-size: 18px; font-weight: 900; letter-spacing: 1.2px; margin: 8px 0; }
+.hint { min-height: 40px; color: #aab6ca; font-size: 13px; margin: 8px 0 20px; }
+button { width: 100%; border: 0; border-radius: 18px; min-height: 66px; color: white; font-size: 18px; font-weight: 900; letter-spacing: .5px; cursor: pointer; touch-action: manipulation; }
+button:active { transform: scale(.985); }
+.start { background: #155eef; box-shadow: 0 8px 24px #155eef55; }
+.stop { margin-top: 12px; background: #c81e35; box-shadow: 0 8px 24px #c81e3555; }
+button:disabled { opacity: .38; cursor: not-allowed; box-shadow: none; }
+.footnote { margin: 25px 2px 0; color: #75839a; font-size: 10px; line-height: 1.5; }
+@media (max-height: 650px) { .app { padding-top: 20px; } .lightbar { margin: 20px 0; } .light { height: 65px; } }
